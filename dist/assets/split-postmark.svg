@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-61 -61 122 122">
+ <defs>
+ <path id="top" d="M-39,0a39 39 0 0 1 78,0"/>
+ <path id="bottom" d="M-49,0a49 49 0 0 0 98,0"/>
+ </defs>
+ <g fill="none" stroke="#9D4214" stroke-width="1.6">
+ <circle r="58"/><circle r="54"/><circle r="34"/>
+ <path d="M-23,6Q-18,2 -10,6T5,6T20,6M-23,13Q-18,9 -10,13T5,13T20,13M-18,20Q-14,18 -8,20T5,20T17,20" stroke-linecap="round" stroke-width="2.1"/>
+ <path d="M-11 0a11 11 0 1 1 22 0Z" fill="#9D4214"/>
+ <path d="M-24 0h8M-22 -8l7 3M-18 -15l6 5M-12 -21l4 7M-4 -24l1 8M4 -24l-1 8M12 -21l-4 7M18 -15l-6 5M22 -8l-7 3M24 0h-8" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+ <g fill="#9D4214" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" font-weight="bold" letter-spacing="3">
+ <circle cx="-44" r="2.5"/><circle cx="44" r="2.5"/>
+ <text><textPath href="#top" startOffset="50%">SPLIT</textPath></text>
+ <text><textPath href="#bottom" startOffset="50%">CROATIA</textPath></text>
+ </g>
+</svg>
