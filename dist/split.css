@@ -1,0 +1,131 @@
+@font-face{font-family:Signature;src:url(assets/fonts/Caveat_700Bold.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Headline;src:url(assets/fonts/BebasNeue_400Regular.woff);font-display:swap}
+@font-face{font-family:Grotesk;src:url(assets/fonts/SpaceGrotesk_700Bold.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Sans;src:url(assets/fonts/DMSans_400Regular.woff);font-display:swap}
+@font-face{font-family:Sans;src:url(assets/fonts/DMSans_700Bold.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Mono;src:url(assets/fonts/DMMono_400Regular.woff);font-display:swap}
+:root{--accent:#9D4214;--ink:#192A3A;--paper:#FFF9F1;--line:#D7C8B7;--muted:#526273;--edge:clamp(1.25rem,5vw,5rem);--wide:88rem;font-family:Sans,Arial,sans-serif}
+body{background:var(--paper)}
+h2,h3{font-family:Grotesk,Arial,sans-serif}
+.top{background:var(--paper)}
+.top-inner,.landing,.youth-page{max-width:var(--wide);margin-inline:auto;padding-inline:var(--edge)}
+.top-inner{padding-block:1.15rem}
+.brand,.hand{font:700 2.45rem/1.1 Signature,cursive;color:var(--accent);white-space:nowrap}
+.brand{gap:.65rem;color:var(--ink);flex:none}.brand-symbol{width:3.25rem;height:auto;flex:none}.brand-name{display:inline-block}
+.place,.directory small,.eyebrow{font:400 .9rem/1.35 Mono,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.place{display:none}
+body[data-route=home] .place{display:block;position:absolute;left:50%;transform:translateX(-50%)}
+.lang{border:0;align-items:center;color:var(--muted)}
+.lang button,.lang button[aria-pressed=true]{padding:.55rem .65rem;background:none;font-size:.95rem;min-width:44px}
+.lang button[aria-pressed=true],.lang button:hover,.top nav a:hover,.textlink,.eyebrow,.qmark,.timeline-item>strong{color:var(--accent)}
+.lang button:hover{text-decoration:underline}
+body:not([data-route=home]) .subnav a[aria-current=page]{color:var(--accent);border-color:var(--accent)}
+.top nav.subnav{font-size:.94rem}
+body[data-route=home] .top{position:relative;border:0}
+body[data-route=home] footer{display:none}
+body[data-route=home] .top-inner{padding-block:clamp(1.4rem,3.8vh,2.4rem)}
+.landing{min-height:calc(100svh - 7.3rem);display:flex;flex-direction:column}
+.front{display:grid;grid-template-columns:1fr 1.03fr;gap:7.3%;align-items:center;padding:clamp(1.35rem,4vh,4rem) 0 clamp(2.5rem,6.6vh,5rem);margin-block:auto}
+.cover,.index-panel{min-width:0;container-type:inline-size}
+.cover h1,.youth-heading h1{font:400 12.65cqw/.98 Headline,Impact,sans-serif;letter-spacing:-.012em;margin:0 0 .45em;color:var(--ink)}
+h1 em{font-style:normal;color:var(--accent)}
+.postcard{position:relative;display:block;width:94%;margin:0 0 0 1.4%;transform:rotate(-2.6deg);border:1px solid #D7C8B7;box-shadow:0 3px 4px #192A3A12,0 13px 22px -14px #192A3A40;background:white;padding:2% 2% 0;transition:transform .28s}
+.postcard:hover{transform:rotate(-.8deg)}
+.postcard>img:first-child{width:100%;height:auto}
+.hand{display:block;text-align:center;font-size:clamp(1.28rem,5.3cqw,2rem);line-height:1.85}
+.seal{width:22%;position:absolute;right:-7%;bottom:-4%;transform:rotate(15deg);filter:drop-shadow(0 0 1px #fff)}
+.hello{display:flex;align-items:center;gap:5%;padding-bottom:5.7%}
+.portrait-link{width:23.5%;flex:none;display:block}
+.portrait{aspect-ratio:.96;overflow:hidden;border-radius:49% 49% 6% 6% / 42% 42% 5% 5%;position:relative}
+.portrait-frame{position:absolute;height:126%;width:233.1%;left:-24.5%;top:-3%}
+.portrait img{width:100%;height:100%;position:absolute;inset:0}
+/* Show only the edited microphone area, keeping the original face and hand. */
+.microphone{mask-image:radial-gradient(ellipse 4.9% 10.1% at 42.35% 70%,black 83%,transparent 100%)}
+.hello h2{font:700 clamp(1.6rem,6.6cqw,2.7rem)/1.07 Grotesk,Arial,sans-serif;letter-spacing:-.055em;margin:0 0 .22em}
+.hello p{margin:0;font-size:clamp(1rem,3.32cqw,1.22rem);line-height:1.42;max-width:38ch;text-wrap:pretty}
+.directory{border-bottom:1px solid var(--line)}
+.directory a{display:flex;align-items:center;border-top:1px solid var(--line);min-height:16.05cqw;gap:4.7%;font:700 7.55cqw/1.16 Grotesk,Arial,sans-serif;letter-spacing:-.055em;transition:color .18s;padding-block:.3em}
+.directory small{color:var(--accent);font-size:clamp(.8rem,2.7cqw,1.05rem);letter-spacing:0}
+.directory svg{margin-left:auto;color:var(--accent);width:6.25%;height:auto;flex:none;transition:transform .22s}
+.directory a:hover,.base a:hover{color:var(--accent)}
+.directory a:hover svg{transform:translate(2px,-2px)}
+.base{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);font-size:1.03rem;font-weight:700;padding:1.5rem 0 1.9rem;gap:.8rem}
+.base a:first-child{color:var(--accent)}
+.base a:hover{text-decoration:underline;text-underline-offset:.25rem}
+.primary,.primary:hover{color:white;background:var(--accent)}
+.primary:hover{background:#8A350E}
+.youth-page{padding-block:clamp(2rem,4vw,4rem)}
+.youth-heading h1{font-size:clamp(2.4rem,7.7vw,7.5rem);margin:0}
+.spread{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding-block:clamp(2rem,4vw,4rem);font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.6;text-wrap:pretty}
+.spread+.spread,.closing-note{border-top:1px solid var(--line)}
+.spread+.spread figure{order:1}
+.spread img{width:100%}
+.spread figure{background:white;padding:.7rem;box-shadow:0 2px 6px #192A3A18;transform:rotate(-1.3deg);border:1px solid #D7C8B7}
+.spread+.spread figure{transform:rotate(1.5deg);padding-bottom:0}
+.spread h2,.closing-note h2{font-size:clamp(1.8rem,3.5vw,3.25rem);letter-spacing:-.055em}
+.spread p[data-de],.spread p[data-en]{display:block;margin-block:.6em}
+.spread p:last-child{margin:0}
+.closing-note{padding:3rem 0 1rem;font-size:1.16rem}
+.closing-note p{max-width:54ch}
+@media(min-width:861px) and (max-width:1250px){
+ body:not([data-route=home]) .top-inner{flex-wrap:wrap;gap:1rem}
+ body:not([data-route=home]) .top nav.subnav{order:3;flex:0 0 100%;justify-content:space-between}
+}
+@media(max-width:860px){
+ .top-inner{flex-wrap:wrap;padding-block:.85rem;gap:.8rem}
+ .top nav.subnav{order:3;width:100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;gap:1.15rem;white-space:nowrap;font-size:.91rem;padding-bottom:.42rem}
+ .landing{min-height:0;max-width:39rem}
+ .front{display:block;padding:1rem 0 0;margin:0}
+ .cover h1{text-align:center;font-size:12.4cqw;margin:0 0 .32em}
+ .postcard{width:92%;margin-inline:auto;transform:rotate(-1.9deg)}
+ .postcard>img:first-child{aspect-ratio:1.73;object-fit:cover;object-position:center 55%}
+ .hello{padding:8.5% 0 5.2%;gap:4%}
+ .hello h2{font-size:clamp(1.45rem,6.9cqw,2.15rem)}
+ .directory a{min-height:17.2cqw;font-size:7.6cqw}
+ .base{border:0;font-size:.92rem;padding:1.2rem 0 1.7rem;flex-wrap:wrap}
+ .spread{display:block;padding-block:2rem}
+ .spread figure{margin:0 0 2rem}
+ .youth-heading h1{font-size:11.2vw}
+ .closing-note{padding-block:2rem 0}
+ .brand{font-size:2rem;gap:.45rem}.brand-symbol{width:2.55rem}
+ body[data-route=home] .top-inner{padding-block:1rem .5rem}
+}
+@media(max-width:630px){
+ body[data-route=home] .place{display:none}
+ .lang button{font-size:.89rem}
+ .top-inner{gap:.4rem}
+ .portrait-link{width:24%}
+ .portrait{aspect-ratio:.84}
+ .portrait-frame{width:266.4%;left:-45%}
+ .hello p{font-size:1rem;line-height:1.35}
+ .base a:nth-child(2){order:3;flex:0 0 100%}
+}
+@media(max-width:370px){
+ .brand{font-size:1.6rem;gap:.35rem}.brand-symbol{width:2.25rem}
+ .top-inner,.landing,.youth-page{padding-inline:1rem}
+ .hello h2{font-size:1.32rem}
+ .directory a{min-height:3.65rem}
+}
+@media(prefers-reduced-motion:reduce){
+ :root{scroll-behavior:auto}
+ .postcard,.directory svg{transition:none}
+}
+@media(max-width:860px){
+ .landing{overflow-x:clip}
+ .top nav.subnav{white-space:normal;flex-wrap:wrap;justify-content:center;column-gap:1.2rem;row-gap:.3rem;overflow:visible;padding:.1rem 0 .35rem}
+ .top nav.subnav a{white-space:nowrap;padding:.2rem 0}
+ .top{position:relative}
+ :root{scroll-padding-top:1rem}
+}
+@media(max-width:400px){
+ .top nav.subnav{column-gap:.8rem;font-size:.885rem}
+}
+
+/* Coastal sunset: the original logo is unchanged; darker clay accents keep text legible. */
+:root{--sunset:#E56F12;--cream:#FFF9F1;--coastal:#192A3A;--clay:#9D4214}
+.brand:focus-visible{outline-offset:6px}.lang button[aria-pressed=true]{color:var(--accent)}
+.postcard,.spread figure{background:#FFFEFA}
+.hello h2{color:var(--ink)}
+.us-card .eyebrow,.us-card .textlink,.video-section .eyebrow,.video-card .textlink{color:#FFC28D}
+.gallery-card:hover{border-color:var(--accent)}
+.gallery-filters button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
